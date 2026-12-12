@@ -1,3 +1,6 @@
+#drive link 
+https://drive.google.com/drive/folders/1M_9ozMBwwpbuJSM40QYnaw-4EdN6Phhe?usp=drive_link
+
 # Loan Portfolio Performance & Risk Analysis
 
 An end-to-end data analytics group project: from raw Excel data to cleaned tables, a data model, DAX KPIs, Python outlier analysis, SQL Server queries, dashboards (Power BI, Excel, Tableau) and business recommendations.
