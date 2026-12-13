@@ -1,3 +1,5 @@
+#python link 
+https://colab.research.google.com/drive/1dYT0aw8GBTXZVcQbc4q6DdBLt3fJpVdj?usp=sharing
 #drive link 
 https://drive.google.com/drive/folders/1M_9ozMBwwpbuJSM40QYnaw-4EdN6Phhe?usp=drive_link
 
